@@ -205,6 +205,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9229cfe53dfd69f0609a49f65461bd93001ea1ef889cd5529dd176593f5338a1"
 
 [[package]]
+name = "hypr-mon-setup"
+version = "0.1.0"
+dependencies = [
+ "cel",
+ "dirs",
+ "inquire",
+ "serde",
+ "serde_json",
+ "subprocess",
+ "toml",
+]
+
+[[package]]
 name = "indexmap"
 version = "2.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -307,19 +320,6 @@ dependencies = [
  "log",
  "wasi",
  "windows-sys 0.48.0",
-]
-
-[[package]]
-name = "mon"
-version = "0.1.0"
-dependencies = [
- "cel",
- "dirs",
- "inquire",
- "serde",
- "serde_json",
- "subprocess",
- "toml",
 ]
 
 [[package]]
