@@ -136,7 +136,7 @@ impl MonitorConfig {
                 }
             }
             MonitorSettings::Mirror { mirror } => {
-                if let Some(target) = self.id.find(monitors.iter()) {
+                if let Some(target) = mirror.find(monitors.iter()) {
                     let names = self.id.filter(monitors.iter()).map(|m| &m.name);
                     for name in names {
                         HyprCtl::mirror(name, &target.name);

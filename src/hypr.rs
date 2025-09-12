@@ -107,8 +107,12 @@ impl HyprCtl {
         hyprctl_command(format!(r#"keyword monitor "{}, disable""#, name));
     }
 
+    /// `hyprctl keyword monitor "DVI-I-1, preferred, auto, 1, mirror, eDP-1"`
     pub fn mirror(name: &str, target: &str) {
-        todo!()
+        hyprctl_command(format!(
+            r#"keyword monitor "{}, preferred, auto, 1, mirror, {}""#,
+            name, target
+        ));
     }
 
     pub fn bind_workspace(name: &str, workspace: u32) {
