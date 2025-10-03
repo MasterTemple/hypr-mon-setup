@@ -1,0 +1,23 @@
+name = "Laptop: Left Orientation"
+description = "270deg Clockwise Orientation"
+
+[[monitors]]
+where = 'mon.make == "BOE"'
+height = 1080
+width = 1920
+x = 0.0
+y = 0.0
+scale = 1.0
+transform = "Left"
+workspaces = [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+]
